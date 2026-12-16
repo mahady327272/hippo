@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- hippo body -->
+    <path android:fillColor="#8F8AAE"
+        android:pathData="M54,70 m-24,0 a24,17 0 1,0 48,0 a24,17 0 1,0 -48,0" />
+    <!-- hippo head -->
+    <path android:fillColor="#9B96BA"
+        android:pathData="M54,50 m-18,0 a18,15 0 1,0 36,0 a18,15 0 1,0 -36,0" />
+    <!-- snout -->
+    <path android:fillColor="#B2ABCC"
+        android:pathData="M54,58 m-14,0 a14,10 0 1,0 28,0 a14,10 0 1,0 -28,0" />
+    <!-- ears -->
+    <path android:fillColor="#8F8AAE"
+        android:pathData="M38,38 m-5,0 a5,4 0 1,0 10,0 a5,4 0 1,0 -10,0" />
+    <path android:fillColor="#8F8AAE"
+        android:pathData="M70,38 m-5,0 a5,4 0 1,0 10,0 a5,4 0 1,0 -10,0" />
+    <!-- eyes -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M44,44 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M64,44 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path android:fillColor="#111111"
+        android:pathData="M44,44 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+    <path android:fillColor="#111111"
+        android:pathData="M64,44 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+    <!-- nostrils -->
+    <path android:fillColor="#4A4568"
+        android:pathData="M48,56 m-2,0 a2,2.6 0 1,0 4,0 a2,2.6 0 1,0 -4,0" />
+    <path android:fillColor="#4A4568"
+        android:pathData="M60,56 m-2,0 a2,2.6 0 1,0 4,0 a2,2.6 0 1,0 -4,0" />
+    <!-- watermelon slice -->
+    <path android:fillColor="#2F9E44"
+        android:pathData="M30,80 a24,24 0 0,0 48,0 z" />
+    <path android:fillColor="#D3F2C0"
+        android:pathData="M32.5,80 a21.5,21.5 0 0,0 43,0 z" />
+    <path android:fillColor="#FF4B5C"
+        android:pathData="M35,80 a19,19 0 0,0 38,0 z" />
+</vector>
